@@ -101,3 +101,11 @@ MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Yeasin Arafat Sadiq.
 No account. No subscription. Zero telemetry.
 
 Built by **Yeasin Arafat Sadiq**, software developer — https://sadiqtbh.dev · All apps: https://sadiqtbh.dev/apps
+
+---
+## 👨‍💻 Developer & Attribution
+
+Developed by **Yeasin Arafat Sadiq**  
+🌐 **Official Website**: [https://ovpnix.xyz](https://ovpnix.xyz)  
+👨‍💻 **Developer Portfolio**: [https://www.sadiqtbh.dev](https://www.sadiqtbh.dev)  
+🐙 **GitHub Profile**: [@sadiqtbh](https://github.com/sadiqtbh)
