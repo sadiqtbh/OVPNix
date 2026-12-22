@@ -26,9 +26,19 @@ Locked into your VPN app — their servers, their account, their telemetry? OVPN
 
 ## Features
 
+**Core features at a glance:**
+
+- **OpenVPN and WireGuard profiles you own** — a client, not a provider
+- **Per-app and per-site VPN control** with 4 routing modes
+- **HTTP, HTTPS and SOCKS5 proxy support** — test a proxy before you connect
+- **Kill switch, DNS protection, IPv6 leak shield and threat filtering**, with a 5-layer protection check and leak test
+- **Flags, live latency and fastest-server pick**
+- **Saved passwords protected with DPAPI**, Wi-Fi trust, tray, auto-start, auto-connect and auto-reconnect
+- **No account, zero telemetry** — free on Windows and Android
+
 ### 1. OpenVPN and WireGuard client
 
-Not a VPN provider — bring your own servers.
+Not a VPN provider — bring your own servers. Import your own OpenVPN or WireGuard profiles and connect with one tap. Each profile can show a flag and live latency, and you can connect to the quickest one.
 
 <div align="center">
 
@@ -36,9 +46,13 @@ Not a VPN provider — bring your own servers.
 
 </div>
 
-### 2. Proxy support, tested first
+### 2. Per-app and per-site control
 
-HTTP, HTTPS and SOCKS5 proxy support, tested first.
+You control the route, with 4 modes: everything through the VPN, only the apps you choose, only the sites you list, or everything except the sites you list.
+
+### 3. Proxy support, tested first
+
+HTTP, HTTPS and SOCKS5 proxy support — test a proxy before you connect, so you know it works before your traffic depends on it.
 
 <div align="center">
 
@@ -46,9 +60,9 @@ HTTP, HTTPS and SOCKS5 proxy support, tested first.
 
 </div>
 
-### 3. WFP kill switch on Windows
+### 4. Kill switch and 5-layer protection
 
-Protection that holds if the tunnel drops.
+Protection that holds if the tunnel drops: a WFP kill switch on Windows, DNS protection, an IPv6 leak shield and optional threat filtering — shown as a 5-layer protection check with a built-in leak test.
 
 <div align="center">
 
@@ -56,9 +70,13 @@ Protection that holds if the tunnel drops.
 
 </div>
 
-### 4. Also on Android
+### 5. Saved passwords, Wi-Fi trust and automation
 
-The same client on your phone — zero telemetry, no account.
+Saved VPN and proxy passwords are protected with DPAPI on Windows. Wi-Fi trust, tray support, auto-start, auto-connect and auto-reconnect keep you protected without thinking about it.
+
+### 6. Also on Android
+
+The same client on your phone — per-app control, proxy tester, zero telemetry, no account.
 
 <div align="center">
 
