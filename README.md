@@ -2,7 +2,7 @@
 
 <img src="https://ovpnix.xyz/assets/logo.png" alt="OVPNix icon" width="128" height="128" />
 
-# OVPNix
+# [Open Source] OVPNix
 
 **A free OpenVPN/WireGuard client for YOUR servers, zero telemetry.**
 
