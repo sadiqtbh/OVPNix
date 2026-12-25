@@ -2,7 +2,11 @@
 
 <img src="https://ovpnix.xyz/assets/logo.png" alt="OVPNix icon" width="128" height="128" />
 
-# [Open Source] OVPNix
+# OVPNix
+
+> [!IMPORTANT]
+> **🌟 100% Open Source & Free** — the full source code is public in this repo under the [MIT license](LICENSE). If it helps you, [⭐ star this repo](https://github.com/sadiqtbh/OVPNix/stargazers) — it really helps other people find it.
+
 
 **A free OpenVPN/WireGuard client for YOUR servers, zero telemetry.**
 
